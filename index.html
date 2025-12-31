@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harapan Tahun Baru</title>
+  <link rel="stylesheet" href="style.css">
+  <body>
+
+<audio id="bgm" loop>
+  <source src="angelbaby.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="stars"></div>
+
+<div class="slide active" id="s1">
+    <img src="pandaslide1.gif" class="gif">
+  <h1>Hallo kamu iyah kamu 👋</h1>
+  <input id="nama" placeholder="Masukkan nama kamu">
+  <button onclick="playMusic(); next()">OK</button>
+</div>
+
+<div class="slide" id="s2">
+    <img src="beruangslide2.gif" class="gif">
+  <h1>Apa yang sudah kamu capai tahun ini? 🌱</h1>
+  <textarea id="capai" placeholder="Tulis apa yang kamu capai tahun ini..."></textarea>
+  <button onclick="next()">Lanjut</button>
+</div>
+
+<div class="slide" id="s3">
+    <img src="pandaslide3.gif" class="gif">
+  <h1>Siapa orang favoritmu di tahun ini? 💖</h1>
+  <input id="favorit">
+  <button onclick="next()">Lanjut</button>
+</div>
+
+<div class="slide" id="s4">
+    <img src="pandaslide4.gif" class="gif">
+  <h1>Harapan tahun depan? ✨🌙</h1>
+  <textarea id="harapan" placeholder="Tulis harapan mu untuk tahun depan"></textarea>
+  <button onclick="showResult()">Selesai</button>
+</div>
+
+<div class="slide" id="s5">
+<div class="foto-wrap">
+  <img src="nadil.jpg" alt="foto">
+  </div>
+
+  <h1 class="judul-akhir">
+  Untuk <span id="outNama"></span> 💖
+</h1>
+
+  <div class="teks-akhir">
+    <p>✨ Yang sudah dicapai: <span id="outCapai"></span></p>
+    <p>💗 Orang favorit:<span id="outFavorit"></span></p>
+    <p>🌙 Harapan:<span id="outHarapan"></span></p>
+  </div>
+  <button onclick="next()">Lihat penutup</button>
+</div>
+<div class="slide from-bottom" id="s6">
+  <h1 class="judul-penutup">🤍</h1>
+
+  <p class="kalimat-penutup">
+    Terima kasih telah meluangkan waktu <br>
+    Dan mengisi nya<br>
+    Dengan sepenuh hati.<br><br>
+    Semoga ke apa yang kamu inginkan<br>
+    bisa terwujud.
+  </p>
+</div>
+<script src="script.js"></script>
+  </body>
+  </html>
